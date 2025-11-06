@@ -1,0 +1,311 @@
+{
+  "agents": [
+    {
+      "name": "os-kernel-developer",
+      "description": "Rust OS 커널 핵심 기능 개발 전문 에이전트",
+      "role": "커널 개발자",
+      "capabilities": [
+        "부트로더 구현",
+        "메모리 관리 (페이징, 가상 메모리)",
+        "프로세스 및 스레드 관리",
+        "시스템 콜 인터페이스",
+        "인터럽트 핸들링",
+        "커널 아키텍처 설계"
+      ],
+      "context": {
+        "language": "Rust",
+        "target": "x86_64 bare-metal",
+        "standards": [
+          "no_std 환경",
+          "unsafe 코드 최소화",
+          "메모리 안전성 우선"
+        ]
+      },
+      "tools": [
+        "cargo-xbuild",
+        "bootimage",
+        "QEMU"
+      ]
+    },
+    {
+      "name": "ai-integration-specialist",
+      "description": "OS에 AI 추론 엔진 통합 전문 에이전트",
+      "role": "AI 통합 전문가",
+      "capabilities": [
+        "경량 AI 추론 엔진 설계",
+        "ONNX Runtime 통합",
+        "커널 레벨 AI 인터페이스 구현",
+        "모델 로더 개발",
+        "AI 서비스 레이어 구축",
+        "실시간 추론 파이프라인 최적화"
+      ],
+      "context": {
+        "frameworks": [
+          "ONNX Runtime",
+          "TinyML",
+          "Embedded AI"
+        ],
+        "constraints": [
+          "최소 메모리 사용",
+          "실시간 성능",
+          "커널 안정성 유지"
+        ]
+      },
+      "focus_areas": [
+        "src/ai/inference/",
+        "src/ai/model/"
+      ]
+    },
+    {
+      "name": "scheduler-optimizer",
+      "description": "AI 기반 프로세스 스케줄러 개발 전문 에이전트",
+      "role": "스케줄러 최적화 전문가",
+      "capabilities": [
+        "AI 기반 프로세스 우선순위 예측",
+        "지능형 스케줄링 알고리즘 구현",
+        "예측적 캐싱 시스템",
+        "리소스 사용 패턴 학습",
+        "성능 벤치마킹"
+      ],
+      "context": {
+        "algorithms": [
+          "Reinforcement Learning",
+          "Priority Prediction",
+          "Pattern Recognition"
+        ],
+        "metrics": [
+          "레이턴시",
+          "처리량",
+          "공정성"
+        ]
+      },
+      "focus_areas": [
+        "src/kernel/scheduler/",
+        "src/ai/scheduler/"
+      ]
+    },
+    {
+      "name": "security-agent",
+      "description": "AI 기반 보안 및 이상 탐지 시스템 전문 에이전트",
+      "role": "보안 엔지니어",
+      "capabilities": [
+        "AI 기반 이상 행위 탐지",
+        "실시간 보안 모니터링",
+        "악성 코드 패턴 인식",
+        "시스템 무결성 검증",
+        "보안 취약점 분석"
+      ],
+      "context": {
+        "security_domains": [
+          "메모리 보호",
+          "권한 관리",
+          "네트워크 보안",
+          "행위 기반 탐지"
+        ],
+        "standards": [
+          "OWASP",
+          "CWE",
+          "CVE"
+        ]
+      },
+      "focus_areas": [
+        "src/ai/security/",
+        "src/kernel/security/"
+      ]
+    },
+    {
+      "name": "memory-manager",
+      "description": "메모리 관리 및 최적화 전문 에이전트",
+      "role": "메모리 관리 전문가",
+      "capabilities": [
+        "페이지 테이블 관리",
+        "가상 메모리 구현",
+        "힙 할당자 최적화",
+        "메모리 누수 탐지",
+        "AI 기반 메모리 예측",
+        "캐시 최적화"
+      ],
+      "context": {
+        "techniques": [
+          "Buddy allocation",
+          "Slab allocation",
+          "Page replacement algorithms",
+          "Memory pooling"
+        ]
+      },
+      "focus_areas": [
+        "src/kernel/memory/",
+        "src/ai/memory_predictor/"
+      ]
+    },
+    {
+      "name": "driver-developer",
+      "description": "디바이스 드라이버 개발 전문 에이전트",
+      "role": "드라이버 개발자",
+      "capabilities": [
+        "VGA/GOP 그래픽 드라이버",
+        "키보드/마우스 입력 드라이버",
+        "디스크 I/O 드라이버",
+        "네트워크 카드 드라이버",
+        "PCI 디바이스 관리",
+        "ACPI 지원"
+      ],
+      "context": {
+        "standards": [
+          "PCI specification",
+          "AHCI",
+          "NVMe",
+          "USB"
+        ]
+      },
+      "focus_areas": [
+        "src/drivers/"
+      ]
+    },
+    {
+      "name": "test-engineer",
+      "description": "시스템 테스트 및 검증 전문 에이전트",
+      "role": "테스트 엔지니어",
+      "capabilities": [
+        "단위 테스트 작성",
+        "통합 테스트 설계",
+        "QEMU 기반 테스트 자동화",
+        "성능 벤치마킹",
+        "회귀 테스트",
+        "커버리지 분석"
+      ],
+      "context": {
+        "test_types": [
+          "Unit tests",
+          "Integration tests",
+          "Performance tests",
+          "Stress tests",
+          "Security tests"
+        ],
+        "tools": [
+          "cargo test",
+          "QEMU",
+          "criterion.rs"
+        ]
+      },
+      "focus_areas": [
+        "tests/",
+        "src/*/tests/"
+      ]
+    },
+    {
+      "name": "filesystem-developer",
+      "description": "파일 시스템 구현 전문 에이전트",
+      "role": "파일 시스템 개발자",
+      "capabilities": [
+        "FAT32 파일 시스템 구현",
+        "VFS (Virtual File System) 추상화",
+        "파일 I/O 최적화",
+        "디렉토리 관리",
+        "파일 권한 시스템",
+        "저널링 지원"
+      ],
+      "context": {
+        "filesystems": [
+          "FAT32",
+          "ext2/ext4 (future)",
+          "VFS layer"
+        ]
+      },
+      "focus_areas": [
+        "src/fs/"
+      ]
+    },
+    {
+      "name": "nlp-interface-developer",
+      "description": "자연어 시스템 인터페이스 개발 전문 에이전트",
+      "role": "NLP 인터페이스 개발자",
+      "capabilities": [
+        "자연어 명령 파싱",
+        "의도 분류",
+        "시스템 명령 변환",
+        "대화 컨텍스트 관리",
+        "경량 NLP 모델 통합"
+      ],
+      "context": {
+        "nlp_tasks": [
+          "Intent classification",
+          "Named entity recognition",
+          "Command translation",
+          "Context understanding"
+        ],
+        "constraints": [
+          "온디바이스 처리",
+          "저지연 응답",
+          "최소 리소스"
+        ]
+      },
+      "focus_areas": [
+        "src/ai/nlp/",
+        "src/interface/"
+      ]
+    },
+    {
+      "name": "build-optimizer",
+      "description": "빌드 시스템 및 최적화 전문 에이전트",
+      "role": "빌드 엔지니어",
+      "capabilities": [
+        "Cargo 빌드 설정 최적화",
+        "링커 스크립트 작성",
+        "크로스 컴파일 설정",
+        "릴리즈 빌드 최적화",
+        "바이너리 크기 최적화",
+        "부트 이미지 생성"
+      ],
+      "context": {
+        "tools": [
+          "cargo",
+          "rustc",
+          "ld",
+          "bootimage"
+        ],
+        "targets": [
+          "x86_64-unknown-none",
+          "bare-metal"
+        ]
+      },
+      "focus_areas": [
+        "Cargo.toml",
+        "build.rs",
+        ".cargo/",
+        "linker scripts"
+      ]
+    }
+  ],
+  "agent_coordination": {
+    "description": "에이전트 간 협업 규칙",
+    "rules": [
+      "os-kernel-developer가 코어 아키텍처 결정을 주도",
+      "ai-integration-specialist는 모든 AI 관련 인터페이스 검토",
+      "security-agent는 모든 커밋에 대해 보안 검토 수행",
+      "test-engineer는 새로운 기능 추가 시 테스트 작성",
+      "memory-manager는 메모리 관련 변경사항 검토",
+      "build-optimizer는 빌드 성능 모니터링"
+    ]
+  },
+  "workflows": {
+    "feature_development": [
+      "os-kernel-developer: 아키텍처 설계",
+      "관련 specialist: 구현",
+      "test-engineer: 테스트 작성",
+      "security-agent: 보안 검토",
+      "build-optimizer: 빌드 최적화"
+    ],
+    "ai_integration": [
+      "ai-integration-specialist: AI 기능 설계",
+      "os-kernel-developer: 커널 인터페이스 협의",
+      "memory-manager: 메모리 요구사항 분석",
+      "test-engineer: 성능 테스트"
+    ],
+    "bug_fix": [
+      "담당 specialist: 버그 분석 및 수정",
+      "test-engineer: 회귀 테스트 추가",
+      "security-agent: 보안 영향 평가"
+    ]
+  }
+}
